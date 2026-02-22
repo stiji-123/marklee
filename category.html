@@ -1,0 +1,140 @@
+<main class="container">
+        <div style="background: var(--primary); color: white; padding: 40px; border-radius: 10px; margin-top: 20px; text-align: center;">
+            <h1 style="font-size: 36px;">Kitchen Essentials</h1>
+            <p>Upgrade your culinary experience with factory-direct tools.</p>
+        </div>
+
+        <div class="category-layout">
+            <aside class="sidebar">
+                <div class="filter-group">
+                    <h4>Categories</h4>
+                    <label><input type="checkbox"> Cookware</label><br>
+                    <label><input type="checkbox"> Cutlery</label><br>
+                    <label><input type="checkbox"> Storage</label>
+                </div>
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <input type="range" min="0" max="5000" style="width: 100%;">
+                    <div style="display:flex; justify-content: space-between; font-size: 14px; margin-top: 5px;">
+                        <span>₹0</span><span>₹5000+</span>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h4>Sort By</h4>
+                    <select style="width: 100%; padding: 8px; border: 1px solid var(--border); border-radius: 5px;">
+                        <option>Recommended</option>
+                        <option>Price: Low to High</option>
+                        <option>Price: High to Low</option>
+                        <option>Best Rated</option>
+                    </select>
+                </div>
+            </aside>
+
+            <div class="product-grid" style="flex: 1;">
+                <div class="product-card">
+                    <img src="https://placehold.co/400x400/eeeeee/8FB7C1?text=Chef+Knife" alt="Product">
+                    <h3>Pro-Series Chef Knife</h3>
+                    <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <div class="price">₹899</div>
+                    <a href="product.html" class="btn-primary" style="width: 100%;">Add to Cart</a>
+                </div>
+                </div>
+        </div>
+    </main>
+    ```
+
+---
+
+### Step 6: The Product Detail Page (`product.html`)
+Showcasing the multi-image gallery, tabbed details, and robust product info.
+
+```html
+    <main class="container">
+        <div class="product-detail">
+            <div class="product-gallery">
+                <img src="https://placehold.co/800x800/eeeeee/8FB7C1?text=Main+Product" class="main-img" alt="Main">
+                <div class="thumbnails">
+                    <img src="https://placehold.co/800x800/eeeeee/8FB7C1?text=View+1" class="active">
+                    <img src="https://placehold.co/800x800/eeeeee/8FB7C1?text=Lifestyle">
+                    <img src="https://placehold.co/800x800/eeeeee/8FB7C1?text=Dimensions">
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h1>Mark Lee Ergo Clean Smart Mop</h1>
+                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> (128 Reviews)</div>
+                <div class="product-price">₹1,299 <span style="font-size: 16px; color: var(--text-light); text-decoration: line-through;">₹2,499</span></div>
+                
+                <ul class="benefits">
+                    <li>Hands-free self-wringing mechanism</li>
+                    <li>360-degree rotating head for tight corners</li>
+                    <li>Includes 2 premium microfiber pads</li>
+                </ul>
+
+                <div class="actions">
+                    <input type="number" value="1" min="1">
+                    <button class="btn-primary" style="flex: 1; background: var(--white); color: var(--primary); border: 2px solid var(--primary);">Add to Cart</button>
+                    <button class="btn-primary" style="flex: 1;">Buy Now</button>
+                </div>
+
+                <div style="margin-top: 30px; font-size: 14px; color: var(--text-light);">
+                    <p><i class="fas fa-truck"></i> Free Delivery by Thursday</p>
+                    <p><i class="fas fa-undo"></i> 7 Days Easy Returns</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tabs-container">
+            <div class="tab-btns">
+                <button class="tab-btn active" data-target="desc">Description</button>
+                <button class="tab-btn" data-target="specs">Specifications</button>
+                <button class="tab-btn" data-target="use">How to Use</button>
+            </div>
+            
+            <div id="desc" class="tab-content active">
+                <h3>Revolutionize your cleaning routine.</h3>
+                <p>The Mark Lee Ergo Clean Smart Mop is designed entirely with the user in mind. Bypassing traditional retail margins allows us to use aerospace-grade aluminum for the handle while keeping the price incredibly affordable.</p>
+            </div>
+            <div id="specs" class="tab-content">
+                <ul>
+                    <li><strong>Material:</strong> Aluminum Alloy Handle, Microfiber Pad</li>
+                    <li><strong>Weight:</strong> 1.2 KG</li>
+                    <li><strong>Warranty:</strong> 1 Year Manufacturer Defect</li>
+                </ul>
+            </div>
+            <div id="use" class="tab-content">
+                <p>1. Attach microfiber pad to velcro base.<br>2. Dip in water and push down to spin wash.<br>3. Move to upper basket and push down to spin dry.</p>
+            </div>
+        </div>
+    </main>
+    ```
+
+---
+
+### Step 7: Information Pages (FAQ, Contact, About)
+For brevity, here are the structural cores of the remaining pages. Place them inside the `<main class="container">` block of your templates.
+
+**`faq.html` core block:**
+```html
+<div class="faq-container">
+    <h2 style="text-align: center; margin-bottom: 30px;">Frequently Asked Questions</h2>
+    
+    <div class="accordion-item">
+        <button class="accordion-header">How long does shipping take? <i class="fas fa-plus"></i></button>
+        <div class="accordion-body">
+            <p>Orders are dispatched within 24 hours. Standard delivery takes 3-5 business days across India.</p>
+        </div>
+    </div>
+    <div class="accordion-item">
+        <button class="accordion-header">What is the return policy? <i class="fas fa-plus"></i></button>
+        <div class="accordion-body">
+            <p>We offer a no-questions-asked 7-day return policy. Items must be in original packaging.</p>
+        </div>
+    </div>
+    <div class="accordion-item">
+        <button class="accordion-header">How do I claim my electronic warranty? <i class="fas fa-plus"></i></button>
+        <div class="accordion-body">
+            <p>Simply email support@marklee.in with your order number and a video of the issue. We will arrange a free pickup and replacement.</p>
+        </div>
+    </div>
+</div>
